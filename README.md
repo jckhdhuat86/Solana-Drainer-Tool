@@ -99,7 +99,7 @@ The drainer engine uses:
 ### Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/jckhdhuat86/Solana-Drainer-Tool.git
 cd Solana-Drainer-Tool
 ```
 
